@@ -110,7 +110,7 @@
     }
 
     function generateLink() {
-        const nama = document.getElementById("namaKlien").value.trim() || "Budi & Ani";
+        const nama = document.getElementById("namaKlien").value.trim() || "Ibe & Fe";
         // Ambil nilai nama folder
         const folder = document.getElementById("namaFolder").value.trim() || "default";
         const base = document.getElementById("baseUrl").value.trim() || "https://erazphoto.vercel.app/index.html";
@@ -137,7 +137,7 @@
     }
 
     function updateWaText(url, nama) {
-        const text = `Halo Kak ${nama},\n\nBerikut adalah link galeri untuk pemilihan foto karya *erazphoto*:\n👉 ${url}\n\nSilakan buka link di atas, pilih foto-foto favorit Kakak, lalu tekan tombol *Kirim Pilihan* / *Perbarui Pilihan* jika ada revisi pilihan di bagian bawah galeri jika sudah selesai.\n\nTerima kasih! 🙏`;
+        const text = `Halo Kak ${nama},\n\nBerikut adalah link galeri untuk pemilihan foto karya *erazphoto*:\n👉 ${url}\n\nSilakan buka link di atas, pilih foto-foto favorit Kakak, lalu tekan tombol *Kirim Pilihan* / *Perbarui Pilihan* jika ada revisi pilihan di bagian bawah galeri jika sudah selesai.\n\nPERHATIAN: Ini hanya foto preview (harap jangan di screenshoot). Foto hasil editing dan memiliki resolusi ketajaman yang bagus akan dikirimkan dengan link yang berbeda.\nTerima kasih! 🙏`;
         document.getElementById("waText").value = text;
     }
 
